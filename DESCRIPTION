@@ -1,0 +1,23 @@
+Package: osmoscan
+Type: ShinyApp
+Title: Analytic Software for Lorrca Osmoscan CSV Files
+Version: 0.2.0
+Authors@R: person("Andreas", "Glenthøj", email = "andreas.glenthoej@regionh.dk",
+                  role = c("aut", "cre"),
+                  comment = "Danish Center for Hemoglobinopathies")
+Description: A Shiny application to load, plot, and compare CSV exports
+    from the Lorrca Osmoscan ektacytometry test, including reference lines,
+    annotations, derivative plots, normalised overlays, and delta-vs-control
+    comparison.
+License: file LICENSE
+Encoding: UTF-8
+Depends: R (>= 3.5)
+Imports:
+    shiny,
+    readr,
+    plotly,
+    magrittr,
+    stringr
+Suggests:
+    testthat
+URL: https://github.com/Glente/osmoscan
