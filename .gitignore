@@ -1,0 +1,9 @@
+# R build artifacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+# Shiny runtime
+rsconnect/
+# Local data
+*.csv
